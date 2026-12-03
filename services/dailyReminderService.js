@@ -30,12 +30,12 @@ const INVALID_TOKEN_CODES = new Set([
 const COPY = [
   [
     { title: "Your Daily Wobble is ready!", body: "A fresh daily level is waiting. Keep your streak going!" },
-    { title: "Good morning from Wobblix", body: "Hop in for today's Daily Wobble and grab your sparks." },
+    { title: "Hop in for a Wobble", body: "Today's Daily Wobble is waiting. Grab your sparks!" },
     { title: "New day, new wobble", body: "Today's Daily Wobble is ready to play." },
   ],
   [
     { title: "Still time for today's Wobble", body: "Finish your Daily Wobble before the day ends and keep your streak." },
-    { title: "Evening wind-down?", body: "A few relaxing levels of Wobblix are waiting for you." },
+    { title: "Time for a quick break?", body: "A few relaxing levels of Wobblix are waiting for you." },
     { title: "Don't lose your streak", body: "Play today's Daily Wobble and collect your reward." },
   ],
 ];
